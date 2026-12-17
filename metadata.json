@@ -1,0 +1,6 @@
+{
+  "name": "Surprise Code",
+  "description": "Create and share personalized Love Surprises with animated Couple Photo Galleries, custom memories, and seven romantic display styles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

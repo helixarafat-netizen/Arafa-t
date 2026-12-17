@@ -1,0 +1,8 @@
+{
+  "name": "Surprice Gift For Anisha's",
+  "description": "A romantic interactive keepsake gift with PIN lock, guided heart-to-heart questions, magic fingerprint reveal, photo memories, love letter, and music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
